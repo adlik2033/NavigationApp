@@ -1,0 +1,42 @@
+﻿<Page
+    x:Class="NavigationApp.Page2"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:NavigationApp"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Background="LightGreen">
+
+    <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="20">
+        <TextBlock Text="СТРАНИЦА 2" 
+                   FontSize="36" 
+                   FontWeight="Bold" 
+                   Foreground="DarkGreen"/>
+
+        <TextBlock x:Name="txtMessage" 
+                   FontSize="20"
+                   HorizontalAlignment="Center"/>
+
+        <Button Content="На главную" 
+                Click="BtnToMain_Click"
+                Background="DarkRed" 
+                Foreground="White"
+                Height="50" 
+                Width="200"/>
+
+        <Button Content="На страницу 1" 
+                Click="BtnToPage1_Click"
+                Background="DarkRed" 
+                Foreground="White"
+                Height="50" 
+                Width="200"/>
+
+        <Button Content="На страницу 3" 
+                Click="BtnToPage3_Click"
+                Background="DarkMagenta" 
+                Foreground="White"
+                Height="50" 
+                Width="200"/>
+    </StackPanel>
+</Page>
